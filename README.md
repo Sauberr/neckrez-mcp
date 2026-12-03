@@ -94,6 +94,7 @@ claude mcp add --transport http neckrez https://neckrez.tech/api/mcp \
 | Tool | What it does | Key permission |
 |---|---|---|
 | `get_account` | Balance, hourly spend, how long the balance lasts, servers against the limit | read |
+| `list_providers` | Which clouds take orders right now, with their location counts | read |
 | `list_options` | Plans with vCPU, RAM, disk, traffic, GPU, prices and locations; filters | read |
 | `list_locations` | Locations with codes, cities, countries | read |
 | `list_os` | OS images and one-click apps | read |
@@ -107,6 +108,7 @@ claude mcp add --transport http neckrez https://neckrez.tech/api/mcp \
 | `destroy_server` | Delete a server (needs `confirm` and the exact name) | destroy |
 | `get_rdns`, `set_rdns` | Reverse DNS (PTR) records | read / deploy |
 | `list_backups`, `create_backup`, `restore_backup`, `delete_backup` | Snapshots kept 7 days | read / deploy / destroy |
+| `set_auto_renew` | Monthly servers: renew from the balance, or switch to hourly billing at the end of the paid month | deploy |
 | `billing_history` | Recent top-ups and charges | read |
 | `list_currencies` | Coins the balance can be topped up with, minimums and VAT | read |
 | `top_up` | Create a crypto payment for you to pay: address, exact amount, network, deadline | billing |

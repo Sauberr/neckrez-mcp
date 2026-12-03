@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.0 — 2026-12-03
+- New tools: `list_providers` (which clouds can be ordered right now) and `set_auto_renew` (turn monthly renewal from the balance on or off).
+- Every tool description now says what the tool does, when to use it, its side effects, what it returns and which key permission it needs; every parameter is described.
+
 ## 1.4.0 — 2026-11-26
 - OAuth 2.1 sign-in at `https://neckrez.tech/mcp`: Claude, ChatGPT and Claude Code connect without an API key; the user picks permissions and an hourly spending cap, and can disconnect the app from the dashboard.
 
