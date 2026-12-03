@@ -1,6 +1,7 @@
 # neckrez-mcp
 
 [![tests](https://github.com/Sauberr/neckrez-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/Sauberr/neckrez-mcp/actions/workflows/test.yml)
+[![Neckrez MCP connector](https://glama.ai/mcp/connectors/io.github.Sauberr/neckrez/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Sauberr/neckrez)
 
 MCP server for [Neckrez](https://neckrez.tech): let an AI assistant (Claude, Cursor, VS Code, any MCP client) list plans and prices, get a quote, create a VPS, dedicated CPU, GPU or bare metal server with your SSH key, and reboot, back up or destroy it from the chat.
 
