@@ -1,0 +1,10 @@
+{
+  "name": "neckrez",
+  "version": "1.5.0",
+  "description": "Let Gemini CLI rent and manage cloud servers (VPS, dedicated CPU, GPU, bare metal) on Neckrez. Pay with crypto, no KYC. Sign in with OAuth and pick permissions and a spending cap.",
+  "mcpServers": {
+    "neckrez": {
+      "httpUrl": "https://neckrez.tech/mcp"
+    }
+  }
+}
